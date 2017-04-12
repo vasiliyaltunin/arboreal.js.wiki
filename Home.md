@@ -1,4 +1,4 @@
-###Welcome to the arboreal.js wiki!
+### Welcome to the arboreal.js wiki!
 
 ## Usage
 
