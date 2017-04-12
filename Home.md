@@ -10,7 +10,7 @@ Add script to you webpage
 ```
 
 
-Arboreal,js provides a set of methods for parsing, manipulating, and
+Arboreal.js provides a set of methods for parsing, manipulating, and
 traversing tree like data structures. A tree can be created from scratch and then extended with child elements.
 
     var tree = new Arboreal()
